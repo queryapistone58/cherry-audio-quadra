@@ -62,3 +62,4 @@ Spend the first week in one section at a time. Load an init patch, mute everythi
 Cherry Audio Quadra is a product of Cherry Audio. ARP and Quadra are trademarks of their respective owners and are referenced here only to describe the instrument being emulated. This page is an independent write-up and is not affiliated with or endorsed by Cherry Audio.
 
 <!-- m:976c10b9bd -->
+
